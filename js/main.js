@@ -140,7 +140,7 @@
     const c = document.createElement('canvas');
     c.width = 1400; c.height = 800;
     const x = c.getContext('2d');
-    const serif = '"Bodoni Moda", Didot, Georgia, serif';
+    const serif = '"Libre Caslon Text", Georgia, serif';
     const sans = '"Schibsted Grotesk", Arial, sans-serif';
     x.textAlign = 'center';
 
@@ -156,7 +156,7 @@
         x.fillStyle = '#B5781A'; x.beginPath(); x.arc(cx, cy, r * .14, 0, Math.PI * 2); x.fill();
       });
       x.fillStyle = '#F5EBD0';
-      x.font = `italic 600 150px ${serif}`; x.fillText('Studio Ipê', 700, 400);
+      x.font = `italic 400 140px ${serif}`; x.fillText('Studio Ipê', 700, 400);
       x.font = `500 44px ${sans}`; x.fillStyle = '#FFD84D'; x.fillText('Arquitetura e interiores', 700, 480);
       x.font = `400 34px ${sans}`; x.fillStyle = 'rgba(245,235,208,.8)'; x.fillText('Asa Sul, Brasília', 700, 540);
     }
@@ -175,7 +175,7 @@
       x.strokeStyle = '#C8A04A'; x.lineWidth = 4; x.strokeRect(390, 150, 620, 500);
       x.lineWidth = 1.5; x.strokeRect(404, 164, 592, 472);
       x.fillStyle = '#142A5C';
-      x.font = `italic 500 128px ${serif}`; x.fillText('Valentina', 700, 380);
+      x.font = `italic 400 118px ${serif}`; x.fillText('Valentina', 700, 380);
       x.font = `700 60px ${sans}`; x.fillStyle = '#B07D1E'; x.fillText('15 anos', 700, 470);
       x.font = `400 36px ${sans}`; x.fillStyle = '#142A5C'; x.fillText('12 de abril, 20h', 700, 550);
     }
@@ -188,7 +188,7 @@
         x.beginPath(); x.moveTo(i, 0); x.lineTo(i + 35, 0); x.lineTo(i + 835, 800); x.lineTo(i + 800, 800); x.fill(); x.restore();
       }
       x.font = `800 170px ${sans}`; x.fillText('SABOR', 700, 370);
-      x.font = `italic 700 120px ${serif}`; x.fillStyle = '#E6007E'; x.fillText('da 207', 700, 500);
+      x.font = `italic 400 112px ${serif}`; x.fillStyle = '#E6007E'; x.fillText('da 207', 700, 500);
       x.font = `600 42px ${sans}`; x.fillStyle = '#141414'; x.fillText('Marmitas e lanches', 700, 600);
     }
     return c.toDataURL('image/jpeg', 0.9);
@@ -283,7 +283,7 @@
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => {
     // garante que as fontes usadas no canvas estão carregadas
     return Promise.all([
-      document.fonts ? document.fonts.load('italic 600 40px "Bodoni Moda"') : null,
+      document.fonts ? document.fonts.load('italic 400 40px "Libre Caslon Text"') : null,
       document.fonts ? document.fonts.load('700 40px "Schibsted Grotesk"') : null
     ]).catch(() => {});
   }).then(prepararAmostras);
