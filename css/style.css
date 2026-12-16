@@ -119,7 +119,7 @@ p { margin: 0; }
   border-bottom: var(--borda);
 }
 .marca { display: flex; align-items: center; gap: .75rem; text-decoration: none; margin-right: auto; }
-.marca__selo { width: 48px; height: 48px; flex: none; }
+.marca__selo { width: 58px; height: 58px; flex: none; border-radius: 50%; box-shadow: 0 3px 10px rgba(12,24,56,.22); }
 .marca__texto { display: flex; flex-direction: column; line-height: 1.1; }
 .marca__texto strong { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.65rem; color: var(--azul); letter-spacing: -.01em; }
 .marca__texto small { font-size: .82rem; color: var(--cinza); }
@@ -475,7 +475,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 /* ---------- RODAPÉ ---------- */
 .rodape { background: var(--noite); color: rgba(255,255,255,.7); padding: 3rem var(--gutter) 7rem; display: grid; gap: .8rem; justify-items: center; text-align: center; border-top: 1px solid rgba(255,255,255,.08); }
 .rodape__marca { display: flex; flex-direction: column; align-items: center; }
-.rodape__marca strong { font-family: var(--serif); font-style: italic; font-size: 2rem; color: var(--ouro-claro); font-weight: 400; }
+.rodape__marca img { width: 150px; height: 150px; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
 .rodape__links { display: flex; gap: 1.5rem; }
 .rodape__links a { color: #fff; }
 .rodape__credito { font-size: var(--t-pequeno); color: rgba(255,255,255,.45); }
@@ -637,7 +637,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 
   .aviso p { flex-direction: column; gap: .1rem; }
   .aviso__sep { display: none; }
-  .marca__selo { width: 42px; height: 42px; }
+  .marca__selo { width: 50px; height: 50px; }
   .marca__texto strong { font-size: 1.5rem; }
   .marca__texto small { display: none; }
 
